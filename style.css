@@ -1,0 +1,135 @@
+/* GLOBAL */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b1120;
+    color: #e2e8f0;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(12px);
+}
+
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #020617, #1e3a8a);
+    color: white;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 0;
+}
+
+.about {
+    background: #2651b750;
+}
+
+.skill {
+    background: #3761c350;
+}
+
+.project {
+    background: #3a68d450;
+}
+
+/* IMAGE */
+img {
+    max-width: 50px;
+    width: 100%;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.382);
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* CARDS */
+.card {
+    background: #111827;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 16px;
+    color: white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 10px grey;
+}
+
+/* BUTTON */
+.btn-primary {
+    background: #3b82f6;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #2563eb;
+}
+
+/* SKILL CARDS */
+.skill-card {
+    background: #111827;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 10px grey;
+}
+
+/* SKILL TAG */
+.skill-tag {
+    background: #1f2937;
+    color: #cbd5f5;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.skill-card:hover .skill-tag {
+    background: #3b83f691;
+    color: white;
+}
+
+/* CONTACT */
+#contact {
+    background: #020617;
+}
+
+/* FOOTER */
+footer {
+    background: #020617;
+    color: #94a3b8;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+p {
+    color: #cbd5f5;
+}
+
+.container {
+    max-width: 1100px;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
