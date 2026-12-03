@@ -1,0 +1,167 @@
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #fff;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.navbar-brand:hover {
+    color: #38bdf8 !important;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(15,23,42,0.9)),
+                url('solarpanel.jpeg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #38bdf8, #22c55e);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #cbd5f5;
+}
+
+/* SECTIONS */
+.section-dark {
+    padding: 80px 0;
+    background: #020617;
+}
+
+.section-light {
+    padding: 80px 0;
+    background: #0f172a;
+}
+
+h2 {
+    font-weight: 600;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    width: 28%;
+    height: 3px;
+    background: #38bdf8;
+    display: block;
+    margin-top: 10px;
+}
+
+/* GALLERY */
+img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-radius: 12px;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(56,189,248,0.3);
+}
+
+/* CARDS */
+.card {
+    color: aliceblue;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    text-align: center;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    background: linear-gradient(135deg, #38bdf8, #22c55e);
+    color: #000;
+}
+
+/* TECH STACK */
+.tech {
+    padding: 10px 18px;
+    border-radius: 25px;
+    background: rgba(56,189,248,0.1);
+    border: 1px solid rgba(56,189,248,0.3);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.tech:hover {
+    background: #38bdf8;
+    color: #000;
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    background: #020617;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* SCROLL ANIMATION */
+section {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s ease forwards;
+}
+
+section:nth-child(even) {
+    animation-delay: 0.2s;
+}
+
+section:nth-child(odd) {
+    animation-delay: 0.4s;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
