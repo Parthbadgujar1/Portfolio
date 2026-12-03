@@ -1,5 +1,5 @@
 # 👋 Hey, I'm Parth Badgujar 
-# Portfolio : https://parthbadgujar1.github.io/Portfolio/
+Portfolio : https://parthbadgujar1.github.io/Portfolio/
 
 <div align="center">
 
