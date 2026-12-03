@@ -1,0 +1,16 @@
+.mycard
+{
+    box-shadow: 10px 10px 20px grey;
+    padding: 10px;
+    background-color: white;
+    border-radius: 20px;
+}
+.mycard p
+{
+    text-align: justify;
+    background-color: white;
+}
+.mycard img
+{
+    border-radius: 20px;
+}
