@@ -59,3 +59,10 @@ addEventListener("scroll", () => {
   const cur = secs.filter(s => s.offsetTop <= y).pop();
   links.forEach(a => a.classList.toggle("on", cur && a.getAttribute("href") === "#" + cur.id));
 });
+
+// hackathon cards: click / Enter toggles details (hover works on desktop via CSS)
+document.querySelectorAll(".hk").forEach(c => {
+  const t = () => { const o = c.classList.toggle("open"); c.setAttribute("aria-expanded", o); };
+  c.addEventListener("click", e => { if (e.target.closest("a")) return; t(); });
+  c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); t(); } });
+});

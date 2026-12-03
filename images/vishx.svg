@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="VishX Technologies preview">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<rect x="30" y="30" width="740" height="390" rx="16" fill="#0b1220" opacity=".55"/>
+<rect x="30" y="30" width="740" height="44" rx="16" fill="#0b1220" opacity=".7"/>
+<circle cx="58" cy="52" r="6" fill="#ff5f56"/><circle cx="78" cy="52" r="6" fill="#ffbd2e"/><circle cx="98" cy="52" r="6" fill="#27c93f"/>
+<rect x="130" y="42" width="400" height="20" rx="10" fill="#fff" opacity=".12"/>
+<text x="60" y="140" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" fill="#fff">🏢 VishX Technologies</text>
+<text x="60" y="190" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#fff" opacity=".85">Official company website</text>
+<rect x="60" y="210" width="160" height="14" rx="7" fill="#fff" opacity=".5"/>
+<rect x="60" y="250" width="410" height="10" rx="5" fill="#fff" opacity=".25"/><rect x="60" y="276" width="360" height="10" rx="5" fill="#fff" opacity=".25"/><rect x="60" y="302" width="300" height="10" rx="5" fill="#fff" opacity=".25"/>
+<rect x="560" y="230" width="170" height="150" rx="12" fill="#fff" opacity=".14"/>
+<rect x="575" y="245" width="140" height="70" rx="8" fill="#fff" opacity=".18"/>
+<rect x="575" y="328" width="90" height="10" rx="5" fill="#fff" opacity=".3"/>
+</svg>
