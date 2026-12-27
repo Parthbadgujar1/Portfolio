@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 738" width="1080" height="738" role="img" aria-labelledby="title description">
+<title id="title">Network features cost precision</title><desc id="description">On the Elliptic test window, shared network features raised recall from 72.39% to 75.44% while precision dropped from 57.31% to 38.79%.</desc>
+<rect width="1080" height="738" fill="#fffefa"/>
+<rect x="52" y="46" width="19" height="19" rx="4" fill="#ba4125"/>
+<text x="86" y="64" font-size="23" font-family="Arial, Liberation Sans, sans-serif" fill="#ba4125" font-weight="700" text-anchor="start" letter-spacing="1.8">MULERING SHIELD</text>
+<text x="1028" y="64" font-size="20" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="700" text-anchor="end" letter-spacing="1.5">PARTH BADGUJAR</text>
+<text x="50" y="131" font-size="47" font-family="Arial, Liberation Sans, sans-serif" fill="#16161a" font-weight="700" text-anchor="start" >Network features cost precision</text>
+<text x="52" y="179" font-size="27" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="400" text-anchor="start" >Elliptic benchmark   /   16,670 labelled transactions in the test period</text>
+<rect x="52" y="213" width="976" height="1.5" rx="0" fill="#d8d6d1"/>
+<text x="52" y="267" font-size="31" font-family="Arial, Liberation Sans, sans-serif" fill="#16161a" font-weight="700" text-anchor="start" >Recall</text>
+<text x="53" y="321" font-size="26" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="400" text-anchor="start" >Transaction only</text>
+<rect x="342" y="300" width="535" height="22" rx="5" fill="#eeece7"/>
+<rect x="342" y="300" width="387.286" height="22" rx="5" fill="#7968b9"/>
+<text x="1027" y="322" font-size="29" font-family="Arial, Liberation Sans, sans-serif" fill="#16161a" font-weight="700" text-anchor="end" >72.39%</text>
+<text x="53" y="374" font-size="26" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="400" text-anchor="start" >With shared features</text>
+<rect x="342" y="353" width="535" height="22" rx="5" fill="#eeece7"/>
+<rect x="342" y="353" width="403.604" height="22" rx="5" fill="#ba4125"/>
+<text x="1027" y="375" font-size="29" font-family="Arial, Liberation Sans, sans-serif" fill="#16161a" font-weight="700" text-anchor="end" >75.44%</text>
+<text x="52" y="459" font-size="31" font-family="Arial, Liberation Sans, sans-serif" fill="#16161a" font-weight="700" text-anchor="start" >Precision</text>
+<text x="53" y="513" font-size="26" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="400" text-anchor="start" >Transaction only</text>
+<rect x="342" y="492" width="535" height="22" rx="5" fill="#eeece7"/>
+<rect x="342" y="492" width="306.609" height="22" rx="5" fill="#7968b9"/>
+<text x="1027" y="514" font-size="29" font-family="Arial, Liberation Sans, sans-serif" fill="#16161a" font-weight="700" text-anchor="end" >57.31%</text>
+<text x="53" y="566" font-size="26" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="400" text-anchor="start" >With shared features</text>
+<rect x="342" y="545" width="535" height="22" rx="5" fill="#eeece7"/>
+<rect x="342" y="545" width="207.526" height="22" rx="5" fill="#ba4125"/>
+<text x="1027" y="567" font-size="29" font-family="Arial, Liberation Sans, sans-serif" fill="#16161a" font-weight="700" text-anchor="end" >38.79%</text>
+<text x="342.0" y="614" font-size="22" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="400" text-anchor="start" >0%</text>
+<text x="609.5" y="614" font-size="22" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="400" text-anchor="middle" >50%</text>
+<text x="877.0" y="614" font-size="22" font-family="Arial, Liberation Sans, sans-serif" fill="#494952" font-weight="400" text-anchor="end" >100%</text>
+<rect x="52" y="649" width="976" height="1.5" rx="0" fill="#d8d6d1"/>
+<text x="52" y="699" font-size="26" font-family="Arial, Liberation Sans, sans-serif" fill="#16161a" font-weight="700" text-anchor="start" >Recall rose 3.05 percentage points. Precision fell 18.52 points.</text>
+</svg>
