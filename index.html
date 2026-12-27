@@ -39,8 +39,8 @@
 </svg><span>Parth Badgujar</span></a>
     <nav id="nav" aria-label="Main">
       <a href="#projects">Work</a>
-      <a href="#websites">Websites</a>
       <a href="#lab">Model lab</a>
+      <a href="#websites">Websites</a>
       <a href="#experience">Experience</a>
       <a href="#about">About</a>
       <a href="#writing">Books</a>
@@ -146,7 +146,7 @@
         <div class="cover"><img src="images/honeypot.svg" alt="" width="720" height="456"></div>
         <span class="result-line">93.3% detection in simulation</span>
         <div class="card-title"><h3>AI-Adaptive Honeypot</h3><svg class="icon" aria-hidden="true"><use href="#i-upRight"/></svg></div>
-        <p>I added a behaviour model that caught 200 more of 1,500 simulated attacks. It still flagged 200 harmless sessions, a trade-off I studied in the lab.</p>
+        <p>My behaviour model raised attack scenarios caught from 12 to 14 of 15, each run 100 times. It still flagged 2 of 7 harmless scenarios, a trade-off I studied in the lab.</p>
         <span class="tagline">Python <i></i> scikit-learn <i></i> FastAPI</span>
       </a>
       <a class="card" href="#project/concrete">
@@ -250,8 +250,47 @@
     </section>
 
   </section>
+  <section class="shell part" id="lab">
+    <div class="section-header"><div><p class="eyebrow">02 / Model lab</p><h2>What did the model miss?</h2></div></div>
+    <div class="lab-panel">
+      <div class="lab-tabs" role="group" aria-label="Choose an experiment">
+        <button data-lab="0" aria-pressed="true">Honeypot</button>
+        <button data-lab="1" aria-pressed="false">MuleRing</button>
+      </div>
+      <div class="lab-columns">
+        <div class="question"><h3 id="lab-title"></h3><p id="lab-sub"></p>
+          <div class="switch" id="variants" role="group" aria-label="Choose comparison"></div>
+          <div class="insight" aria-live="polite"><strong id="lab-score"></strong><p id="lab-meaning"></p></div>
+        </div>
+        <div class="matrix">
+          <div class="matrix-top row"><span id="lab-type"></span><span id="lab-size"></span></div>
+          <div id="dots" role="img"></div>
+          <div id="key"></div>
+        </div>
+      </div>
+      <div class="lab-foot"><a class="text-btn" id="lab-case" href="#project/honeypot">Read the study <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="text-btn" id="lab-source" href="https://github.com/Parthbadgujar1/HoneyPot/tree/main/report/data" target="_blank" rel="noopener">Source data <svg class="icon" aria-hidden="true"><use href="#i-upRight"/></svg></a></div>
+    </div>
+    <section class="baseline" id="baseline" aria-labelledby="baseline-head">
+      <div class="lesson">
+        <p class="eyebrow">Try it / Forecasting</p>
+        <h3 id="baseline-head">What if one week is unusual?</h3>
+        <p>Imagine you spent ₹900, ₹1,000 and ₹1,100 in three weeks. Change week four to see how two simple forecasts for week five respond.</p>
+        <p>In FinSight, the four-week median beat my random forest across 26 test weeks. That result made me check simple forecasts first.</p>
+        <a class="text-btn" href="#project/finsight-weekly">Read the FinSight study <svg class="icon" aria-hidden="true"><use href="#i-upRight"/></svg></a>
+      </div>
+      <div class="activity">
+        <label for="expense">Week four <output id="amount" for="expense">₹3,000</output></label>
+        <input id="expense" type="range" min="0" max="6000" step="50" value="3000">
+        <div class="scale"><span>₹0</span><span>₹6,000</span></div>
+        <div class="forecast"><span>Four-week mean</span><strong id="average">₹1,500</strong><div><i id="avg-bar"></i></div></div>
+        <div class="forecast median"><span>Four-week median</span><strong id="median">₹1,050</strong><div><i id="med-bar"></i></div></div>
+        <p id="explain" aria-live="polite"></p>
+        <button type="button" class="reset-demo" id="reset-example">Reset example</button>
+      </div>
+    </section>
+  </section>
   <section class="shell part" id="websites">
-    <div class="section-header"><div><p class="eyebrow">02 / Web development</p><h2>Live websites</h2></div></div>
+    <div class="section-header"><div><p class="eyebrow">03 / Web development</p><h2>Live websites</h2></div></div>
     <div class="showroom">
       <div class="web-list">
         <a class="web-row current" data-site="vishx" href="https://vishxtechnologies.online/" target="_blank" rel="noopener noreferrer" aria-label="Visit VishX Technologies in a new tab">
@@ -298,45 +337,6 @@
         <div class="web-print" data-print="brainsmart"><img src="images/web-brainsmart.svg" loading="lazy" decoding="async" width="800" height="640" alt=""><span class="address">brainsmartschool.vercel.app</span><span class="print-stack">React · Vite · React Router</span></div>
       </div>
     </div>
-  </section>
-  <section class="shell part" id="lab">
-    <div class="section-header"><div><p class="eyebrow">03 / Model lab</p><h2>What did the model miss?</h2></div></div>
-    <div class="lab-panel">
-      <div class="lab-tabs" role="group" aria-label="Choose an experiment">
-        <button data-lab="0" aria-pressed="true">Honeypot</button>
-        <button data-lab="1" aria-pressed="false">MuleRing</button>
-      </div>
-      <div class="lab-columns">
-        <div class="question"><h3 id="lab-title"></h3><p id="lab-sub"></p>
-          <div class="switch" id="variants" role="group" aria-label="Choose comparison"></div>
-          <div class="insight" aria-live="polite"><strong id="lab-score"></strong><p id="lab-meaning"></p></div>
-        </div>
-        <div class="matrix">
-          <div class="matrix-top row"><span id="lab-type"></span><span id="lab-size"></span></div>
-          <div id="dots" role="img"></div>
-          <div id="key"></div>
-        </div>
-      </div>
-      <div class="lab-foot"><a class="text-btn" id="lab-case" href="#project/honeypot">Read the study <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="text-btn" id="lab-source" href="https://github.com/Parthbadgujar1/HoneyPot/tree/main/report/data" target="_blank" rel="noopener">Source data <svg class="icon" aria-hidden="true"><use href="#i-upRight"/></svg></a></div>
-    </div>
-    <section class="baseline" id="baseline" aria-labelledby="baseline-head">
-      <div class="lesson">
-        <p class="eyebrow">Try it / Forecasting</p>
-        <h3 id="baseline-head">What if one week is unusual?</h3>
-        <p>Imagine you spent ₹900, ₹1,000 and ₹1,100 in three weeks. Change week four to see how two simple forecasts for week five respond.</p>
-        <p>In FinSight, the four-week median beat my random forest across 26 test weeks. That result made me check simple forecasts first.</p>
-        <a class="text-btn" href="#project/finsight-weekly">Read the FinSight study <svg class="icon" aria-hidden="true"><use href="#i-upRight"/></svg></a>
-      </div>
-      <div class="activity">
-        <label for="expense">Week four <output id="amount" for="expense">₹3,000</output></label>
-        <input id="expense" type="range" min="0" max="6000" step="50" value="3000">
-        <div class="scale"><span>₹0</span><span>₹6,000</span></div>
-        <div class="forecast"><span>Four-week mean</span><strong id="average">₹1,500</strong><div><i id="avg-bar"></i></div></div>
-        <div class="forecast median"><span>Four-week median</span><strong id="median">₹1,050</strong><div><i id="med-bar"></i></div></div>
-        <p id="explain" aria-live="polite"></p>
-        <button type="button" class="reset-demo" id="reset-example">Reset example</button>
-      </div>
-    </section>
   </section>
   <section class="shell part" id="experience">
     <div class="two-col">
@@ -486,4 +486,5 @@
   <div class="dialog-bar row"><button id="all" class="text-btn"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg> All projects</button><button class="circle close" aria-label="Close project"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
   <article id="project-content"><h2 id="project-title">Project</h2></article>
 </dialog>
+<script defer src="js/tour.js"></script>
 </body></html>

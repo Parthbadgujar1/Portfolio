@@ -328,7 +328,7 @@
       outcomes = [['Detected', hits, 'mint'], ['Missed', misses, 'accent'],
         ['False alarms', metrics.falseAlarmsPerRun, 'amber'],
         ['Cleared', metrics.benignTrials - metrics.falseAlarmsPerRun, 'gray']];
-      note = choice ? 'The model caught 200 more attacks. Both runs still flagged 200 of 700 harmless trials (28.6%).' :
+      note = choice ? 'The model caught 2 more of 15 attack scenarios (200 more trials). Both runs still flagged 2 of 7 harmless scenarios.' :
         'The baseline caught 1,200 attacks and missed 300. It also flagged 200 harmless trials.';
     } else {
       const window = metrics.windows[choice];
