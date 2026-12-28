@@ -18,6 +18,14 @@ I'm **Parth Mahendra Badgujar**, an AI/ML intern at **DevNest** and a B.Tech stu
 
 My current projects bring computer vision to everyday tasks, from making a request with a gesture to reading a food label. I also write guides for students learning how software works.
 
+## Explore the evidence
+
+| Project | What to inspect |
+| --- | --- |
+| [CareerSaathi](https://github.com/Parthbadgujar1/CarrerSaathi) | [Model evaluation](https://github.com/Parthbadgujar1/CarrerSaathi/blob/main/ml-service/models/metrics.json) comparing academic risk predictions against a rule-based baseline on synthetic records. |
+| [Adaptive honeypot](https://github.com/Parthbadgujar1/HoneyPot) | [Policy comparison](https://github.com/Parthbadgujar1/HoneyPot/blob/main/report/data/adaptive_evaluation.json) measuring how long simulated sessions lasted under different decoy policies. |
+| [MuleRing Shield](https://github.com/Parthbadgujar1/MuleRing) | [Elliptic benchmark](https://github.com/Parthbadgujar1/MuleRing/blob/main/app/reports/elliptic.json) showing where network signals failed to improve the model. |
+
 ## In development
 
 <table>
